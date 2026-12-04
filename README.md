@@ -1,6 +1,6 @@
 # Mandragora Build
 
-Unofficial community website for **Mandragora: Whispers of the Witch Tree**: build planner, equipment compendium and guides.
+Unofficial community build planner for **Mandragora: Whispers of the Witch Tree**: create, save and share builds (classes, talents and equipment).
 
 **Live site:** https://kaevor07.github.io/Mandragora-build/
 
@@ -35,7 +35,7 @@ src/
   components/      Reusable UI components
     navigation/  common/  layout/
   pages/           One folder per site section
-    Home/  Builds/  Classes/  Equipment/  Compendium/  Guides/  NotFound/
+    Home/  Builds/  NotFound/
   features/        Feature modules (logic + dedicated components)
     build-planner/  talent-tree/  equipment/
   data/            Game data (verified, or explicitly marked as placeholder)
