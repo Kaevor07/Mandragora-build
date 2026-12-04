@@ -4,7 +4,7 @@ Unofficial community build planner for **Mandragora: Whispers of the Witch Tree*
 
 **Live site:** https://kaevor07.github.io/Mandragora-build/
 
-> Work in progress.
+> Work in progress — see the [roadmap](ROADMAP.md).
 
 ## Tech stack
 
