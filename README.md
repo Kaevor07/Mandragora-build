@@ -10,6 +10,7 @@ Unofficial community website for **Mandragora: Whispers of the Witch Tree**: bui
 
 - [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/) (dev server and build)
+- [React Router](https://reactrouter.com/) (navigation, hash mode: URLs look like `/#/builds` so they work on GitHub Pages)
 - [Oxlint](https://oxc.rs/) (linting)
 - Hosted on GitHub Pages, deployed automatically by GitHub Actions on every push to `main`
 
@@ -34,7 +35,7 @@ src/
   components/      Reusable UI components
     navigation/  common/  layout/
   pages/           One folder per site section
-    Home/  Builds/  Classes/  Equipment/  Compendium/  Guides/
+    Home/  Builds/  Classes/  Equipment/  Compendium/  Guides/  NotFound/
   features/        Feature modules (logic + dedicated components)
     build-planner/  talent-tree/  equipment/
   data/            Game data (verified, or explicitly marked as placeholder)
