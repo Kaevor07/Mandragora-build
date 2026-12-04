@@ -1,8 +1,8 @@
 /*
- * Styles globaux — base provisoire (phase 1).
+ * Global styles — temporary base.
  *
- * Thème sombre neutre uniquement. La direction artistique
- * (fantasy gothique, grimoire) sera définie dans une phase dédiée.
+ * Neutral dark theme only. The art direction
+ * (gothic fantasy, grimoire) will be defined in a dedicated phase.
  */
 
 :root {
@@ -38,7 +38,7 @@ h3 {
   color: var(--color-heading);
 }
 
-/* Page d'accueil provisoire */
+/* Temporary home page */
 .home {
   max-width: 720px;
   margin: 0 auto;

@@ -1,9 +1,9 @@
 /**
- * Page d'accueil — version provisoire (phase 1).
+ * Home page — temporary version.
  *
- * Sert uniquement à vérifier que le projet démarre correctement.
- * Le contenu définitif (présentation, navigation, actualités) sera
- * développé dans une phase ultérieure.
+ * Only used to check that the project runs correctly.
+ * The final content (introduction, navigation, news) will be
+ * built in a later phase.
  */
 function HomePage() {
   return (

@@ -1,10 +1,10 @@
 import HomePage from './pages/Home/HomePage'
 
 /**
- * Composant racine de l'application.
+ * Root component of the application.
  *
- * Phase 1 : affiche uniquement la page d'accueil provisoire.
- * La navigation (routage entre les pages) sera ajoutée dans une phase ultérieure.
+ * For now it only renders the temporary home page.
+ * Navigation (routing between pages) will be added in a later phase.
  */
 function App() {
   return <HomePage />

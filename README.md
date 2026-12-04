@@ -1,49 +1,54 @@
 # Mandragora Build
 
-Site communautaire non officiel consacré au jeu **Mandragora: Whispers of the Witch Tree** : planificateur de builds, compendium d'équipements, guides.
+Unofficial community website for **Mandragora: Whispers of the Witch Tree**: build planner, equipment compendium and guides.
 
-> Projet en cours de développement — phase 1 (initialisation).
+**Live site:** https://kaevor07.github.io/Mandragora-build/
 
-## Stack
+> Work in progress.
+
+## Tech stack
 
 - [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vite.dev/) (serveur de développement et build)
-- [Oxlint](https://oxc.rs/) (analyse du code)
-- Hébergement prévu : GitHub Pages
+- [Vite](https://vite.dev/) (dev server and build)
+- [Oxlint](https://oxc.rs/) (linting)
+- Hosted on GitHub Pages, deployed automatically by GitHub Actions on every push to `main`
 
-## Commandes
+## Commands
 
-| Commande          | Rôle                                                   |
-| ----------------- | ------------------------------------------------------ |
-| `npm install`     | Installe les dépendances                               |
-| `npm run dev`     | Lance le site en local (rechargement automatique)      |
-| `npm run build`   | Vérifie les types puis génère le site dans `dist/`     |
-| `npm run preview` | Sert localement la version générée dans `dist/`        |
-| `npm run lint`    | Analyse le code                                        |
+| Command           | Purpose                                              |
+| ----------------- | ---------------------------------------------------- |
+| `npm install`     | Install dependencies                                 |
+| `npm run dev`     | Start the local dev server (hot reload)              |
+| `npm run build`   | Type-check, then build the site into `dist/`         |
+| `npm run preview` | Serve the built `dist/` folder locally               |
+| `npm run lint`    | Lint the code                                        |
 
-## Organisation du code
+> On Windows, if PowerShell blocks `npm` scripts, use `npm.cmd` instead (e.g. `npm.cmd run dev`).
+
+## Project structure
 
 ```
-public/            Fichiers statiques servis tels quels
+public/            Static files served as-is
   images/  icons/  logo/
 src/
-  components/      Composants réutilisables
+  components/      Reusable UI components
     navigation/  common/  layout/
-  pages/           Une page par section du site
+  pages/           One folder per site section
     Home/  Builds/  Classes/  Equipment/  Compendium/  Guides/
-  features/        Modules fonctionnels (logique + composants dédiés)
+  features/        Feature modules (logic + dedicated components)
     build-planner/  talent-tree/  equipment/
-  data/            Données du jeu (vérifiées ou marquées comme provisoires)
+  data/            Game data (verified, or explicitly marked as placeholder)
     classes/  talents/  skills/  equipment/
-  services/        Accès aux données, URL de partage, stockage…
-  styles/          Styles globaux
-  types/           Types TypeScript partagés
-  App.tsx          Composant racine
-  main.tsx         Point d'entrée
+  services/        Data access, share URLs, storage…
+  styles/          Global styles
+  types/           Shared TypeScript types
+  App.tsx          Root component
+  main.tsx         Entry point
+.github/workflows/ GitHub Pages deployment
 ```
 
-Les fichiers `.gitkeep` permettent seulement de versionner les dossiers encore vides ; ils peuvent être supprimés dès qu'un dossier contient un vrai fichier.
+`.gitkeep` files only exist so Git tracks empty folders; remove them once a folder contains real files.
 
-## Données du jeu
+## Game data
 
-Aucune donnée du jeu n'est inventée. Toute donnée non vérifiée doit être explicitement marquée comme **provisoire**.
+No game data is made up. Any unverified data must be explicitly marked as a **placeholder**.

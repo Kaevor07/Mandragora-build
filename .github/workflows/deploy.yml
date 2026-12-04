@@ -1,5 +1,5 @@
-# Déploiement automatique sur GitHub Pages.
-# Se déclenche à chaque push sur la branche main (ou manuellement depuis l'onglet Actions).
+# Automatic deployment to GitHub Pages.
+# Runs on every push to main (or manually from the Actions tab).
 name: Deploy to GitHub Pages
 
 on:
@@ -12,7 +12,7 @@ permissions:
   pages: write
   id-token: write
 
-# Un seul déploiement à la fois ; un déploiement en cours n'est pas annulé.
+# Only one deployment at a time; an in-progress deployment is not cancelled.
 concurrency:
   group: pages
   cancel-in-progress: false
