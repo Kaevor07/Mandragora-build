@@ -1,0 +1,52 @@
+/*
+ * Styles globaux — base provisoire (phase 1).
+ *
+ * Thème sombre neutre uniquement. La direction artistique
+ * (fantasy gothique, grimoire) sera définie dans une phase dédiée.
+ */
+
+:root {
+  --color-bg: #121014;
+  --color-text: #d8d2c8;
+  --color-text-muted: #8f877c;
+  --color-heading: #efe6d6;
+
+  --font-body: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  color-scheme: dark;
+  font: 16px/1.5 var(--font-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--color-bg);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-heading);
+}
+
+/* Page d'accueil provisoire */
+.home {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.home__status {
+  color: var(--color-text-muted);
+  font-style: italic;
+}
