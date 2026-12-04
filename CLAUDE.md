@@ -36,6 +36,8 @@ The site does **one thing: create, save and share builds**.
 - **Never invent game data** (classes, talents, skills, stats, equipment, effects).
 - Data must come from reliable sources or be provided by the user.
 - Missing data → use placeholders that are **clearly marked as placeholders** in code and in the UI.
+- Every data entry carries a `provenance` (`src/types/provenance.ts`): `confirmed`, `official-preview` (dev diaries / pre-release) or `placeholder`, plus source ids from `src/data/sources.ts`. Unknown numeric rules stay `null` in `src/data/rules.ts`.
+- Research notes, sources and open questions: [docs/game-mechanics.md](docs/game-mechanics.md). Keep it updated. Do not use third-party guides that contradict official sources.
 
 ## Tech stack
 
@@ -72,8 +74,11 @@ src/
   data/         classes/, talents/, skills/, equipment/   (game data)
   services/     data access, share URLs, storage
   styles/       global.css
-  types/        shared TypeScript types
+  types/        shared TypeScript types (game, talents, skills, equipment, build, provenance)
+docs/           game-mechanics.md (research and sources)
 ```
+
+- A `Build` stores only ids and choices (never names or numbers), and has a `formatVersion` for future migrations of saved/shared builds.
 
 - Navigation links are declared once in `src/components/navigation/navLinks.ts`; routes in `src/App.tsx`.
 - Set the browser tab title with `usePageTitle()` on each page.

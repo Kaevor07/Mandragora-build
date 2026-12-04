@@ -31,19 +31,25 @@ Legend: ✅ done · 🔜 next candidates · ⏳ later
   - Compendium, Guides, and standalone Classes / Equipment pages were removed.
 - Builds page with placeholder panels: *Classes & talents*, *Equipment*.
 
+## ✅ Phase 4 — Build data model
+
+- Research of official sources (dev diaries, official guides) → [docs/game-mechanics.md](docs/game-mechanics.md), including the list of unknowns.
+- TypeScript types in `src/types/`: classes, damage types, stats, talent tree (4 node types, cross-class links), Active Skills, equipment (2 weapon sets, 5 armor slots, 4 rings, enchants) and the `Build` itself (ids only, versioned for save/share).
+- Provenance on every piece of data: `confirmed` / `official-preview` / `placeholder`.
+- First data: the six classes, known game rules (unknown values left `null`), source list.
+
 ## 🔜 Next candidates (to be validated)
+
+### Game data source
+
+- Decide where detailed data comes from (talent tree layouts, skills, items): reliable wiki, in-game checks, or manual input.
+- Fill one class tree first (e.g. Vanguard) to validate the model.
 
 ### Art direction
 
 - Gothic fantasy / grimoire look: color palette, fonts (free, e.g. Google Fonts), subtle ornaments.
 - Temporary logo and favicon.
 - Must stay readable and uncluttered, especially in the planner.
-
-### Build data model
-
-- TypeScript types for a build: classes and hybrid point allocation, talents, skills, equipment.
-- Choose the source of game data (reliable source or data provided manually).
-- Any missing data uses clearly marked placeholders.
 
 ## ⏳ Later
 
