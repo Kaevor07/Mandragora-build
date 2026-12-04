@@ -10,9 +10,30 @@ export interface GameClass {
 }
 
 /**
+ * Order of the class tabs above the talent tree (Q / E to cycle), as seen
+ * on official screenshots. Since trees are joined at their sides, this is
+ * likely the adjacency order (wrapping around: Flameweaver ↔ Vanguard,
+ * consistent with "move left to the Flameweaver tree" in Dev Diary #2).
+ */
+export const CLASS_TREE_ORDER: { order: ClassId[]; provenance: Provenance } = {
+  order: [
+    'vanguard',
+    'vindicator',
+    'wyldwarden',
+    'nightshade',
+    'spellbinder',
+    'flameweaver',
+  ],
+  provenance: {
+    status: 'official-preview',
+    sources: ['dev-diary-2-screenshots', 'dev-diary-2'],
+    note: 'Inferred from tab icons (Astral star, tree, poison skull, Chaos burst, flame) and their link to adjacency is assumed. To confirm in game.',
+  },
+}
+
+/**
  * The six classes. Names are official; summaries paraphrase official texts.
- * Order is alphabetical: the in-game arrangement of the joined trees
- * (which classes are adjacent) is not documented yet.
+ * Listed alphabetically; see CLASS_TREE_ORDER for the in-game order.
  */
 export const CLASSES: GameClass[] = [
   {

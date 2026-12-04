@@ -11,7 +11,8 @@ export interface ActiveSkill {
   name: string
   /** Class the skill belongs to. */
   classId: ClassId
-  description: string
+  /** Absent while no reliable description is available. */
+  description?: string
   /** Resource consumed, if known (e.g. Adrenaline, Mana). */
   resource?: ResourceId
   damageTypes?: DamageType[]

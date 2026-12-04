@@ -38,12 +38,18 @@ Legend: ✅ done · 🔜 next candidates · ⏳ later
 - Provenance on every piece of data: `confirmed` / `official-preview` / `placeholder`.
 - First data: the six classes, known game rules (unknown values left `null`), source list.
 
+## ✅ Phase 5 — Vanguard data (partial)
+
+- From official dev diary text and in-game screenshots: Starting Node, 11 of 16 Talents, 8 Active Skills (names), likely class order around the tree.
+- Text quality tracked per node (in-game / dev diary / summary only).
+- Not available from official sources: 5 Talents, all Attribute and Choice Nodes, the tree layout.
+- Data integrity check (unique ids, valid sources, talent count) run before commit.
+
 ## 🔜 Next candidates (to be validated)
 
-### Game data source
+### Complete game data
 
-- Decide where detailed data comes from (talent tree layouts, skills, items): reliable wiki, in-game checks, or manual input.
-- Fill one class tree first (e.g. Vanguard) to validate the model.
+- Missing data (Vanguard layout and nodes, other classes, items) cannot come from official sources: needs in-game checks / screenshots from the released game, or a reliable community source.
 
 ### Art direction
 

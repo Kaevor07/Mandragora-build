@@ -20,10 +20,15 @@ interface TalentNodeBase {
   kind: TalentNodeKind
   /** Class tree this node belongs to. */
   classId: ClassId
-  /** Position in the tree drawing (unit grid, filled with the real layout data). */
-  position: { x: number; y: number }
-  /** Ids of directly connected nodes (may belong to another class's tree). */
+  /** Position in the tree drawing. Absent while the real layout is unknown. */
+  position?: { x: number; y: number }
+  /**
+   * Ids of directly connected nodes (may belong to another class's tree).
+   * Empty while the real layout is unknown.
+   */
   links: string[]
+  /** Talent Points needed to unlock the node (in-game tooltip shows it). */
+  cost?: number
   provenance: Provenance
 }
 

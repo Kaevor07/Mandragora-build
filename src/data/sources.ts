@@ -26,6 +26,14 @@ export const SOURCES: DataSource[] = [
     official: true,
   },
   {
+    id: 'dev-diary-2-screenshots',
+    title:
+      'Dev Diary #2 — Talent Tree Progression (in-game screenshots, MY.GAMES mirror)',
+    url: 'https://about.my.games/news/295',
+    date: '2024-12-05',
+    official: true,
+  },
+  {
     id: 'dev-diary-3',
     title: 'Dev Diary #3 — Class Playstyles',
     url: 'https://mandragoragame.com/news/dev-diary/class-playstyles/',
